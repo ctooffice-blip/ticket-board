@@ -1,0 +1,21 @@
+name: Course checks
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  trainings:
+    if: ${{ !github.event.repository.is_template }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Check Trainings touched by this change
+        run: npm run check -- --changed --base "${{ github.event.before }}"

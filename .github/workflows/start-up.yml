@@ -1,0 +1,42 @@
+name: Start up learner board
+on:
+  create:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: start-up
+  cancel-in-progress: false
+jobs:
+  start:
+    if: ${{ !github.event.repository.is_template && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: learner
+        name: Check learner
+        run: echo "current=$(jq -r '.learner' course/learner.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.learner.outputs.current == 'template'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+        if: steps.learner.outputs.current == 'template'
+      - name: Prepare the learner board
+        if: steps.learner.outputs.current == 'template'
+        env:
+          OWNER: ${{ github.repository_owner }}
+          OWNER_EMAIL: ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com
+        run: |
+          npx tsx scripts/course/start-up.ts --owner "$OWNER"
+          git config user.name "Board start-up"
+          git config user.email "$OWNER_EMAIL"
+          if ! git diff --quiet -- course/learner.json; then
+            git commit -m "Set up the board for its learner" -- course/learner.json
+            git push
+          fi

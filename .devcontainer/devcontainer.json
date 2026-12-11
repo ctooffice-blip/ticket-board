@@ -1,0 +1,8 @@
+{
+  "name": "Ticket board",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "forwardPorts": [3000],
+  "portsAttributes": { "3000": { "label": "Ticket board", "onAutoForward": "notify" } },
+  "customizations": { "vscode": { "extensions": ["anthropic.claude-code", "openai.chatgpt"] } },
+  "postCreateCommand": "npm install && (curl -fsSL https://claude.ai/install.sh | bash || echo 'Claude Code terminal tool not installed. Run this in the terminal: curl -fsSL https://claude.ai/install.sh | bash')"
+}

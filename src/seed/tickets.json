@@ -1,0 +1,195 @@
+{
+  "companies": [
+    {
+      "id": "juniper",
+      "name": "Juniper Tiles"
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit Bakery"
+    }
+  ],
+  "statuses": [
+    "new",
+    "open",
+    "waiting_on_customer",
+    "resolved",
+    "closed"
+  ],
+  "tickets": [
+    {
+      "id": "T-101",
+      "company": "juniper",
+      "subject": "Match the glaze sample",
+      "status": "new",
+      "category": "Question",
+      "customer": {
+        "name": "Lina Surin",
+        "email": "lina.surin@example.com"
+      },
+      "opened": "2026-10-03T08:30:00Z",
+      "updated": "2026-10-03T11:45:00Z",
+      "message": "Does the satin glaze match the sample in my order?",
+      "internalNote": "Check the sample card before replying."
+    },
+    {
+      "id": "T-102",
+      "company": "juniper",
+      "subject": "Chipped corner on delivery",
+      "status": "open",
+      "category": "Problem",
+      "customer": {
+        "name": "Omar Rafi",
+        "email": "omar.rafi@example.com"
+      },
+      "opened": "2026-10-09T08:30:00Z",
+      "updated": "2026-10-09T11:45:00Z",
+      "message": "One of the wall tiles arrived with a chipped corner. Can you send a replacement?"
+    },
+    {
+      "id": "T-103",
+      "company": "juniper",
+      "subject": "Hold my tile parcel",
+      "status": "waiting_on_customer",
+      "category": "Request",
+      "customer": {
+        "name": "Liv Aune",
+        "email": "liv.aune@example.com"
+      },
+      "opened": "2026-10-10T08:30:00Z",
+      "updated": "2026-10-10T11:45:00Z",
+      "message": "Please keep my parcel at the counter until I can collect it.",
+      "internalNote": "Ask which day suits the customer."
+    },
+    {
+      "id": "T-104",
+      "company": "juniper",
+      "subject": "Care for matte tiles",
+      "status": "resolved",
+      "category": "Question",
+      "customer": {
+        "name": "Dara Vann",
+        "email": "dara.vann@example.com"
+      },
+      "opened": "2026-10-06T08:30:00Z",
+      "updated": "2026-10-06T11:45:00Z",
+      "message": "What should I use to clean matte tiles?"
+    },
+    {
+      "id": "T-105",
+      "company": "juniper",
+      "subject": "Missing edge trim",
+      "status": "open",
+      "category": "Problem",
+      "customer": {
+        "name": "Noor Basri",
+        "email": "noor.basri@example.com"
+      },
+      "opened": "2026-10-07T08:30:00Z",
+      "updated": "2026-10-07T11:45:00Z",
+      "message": "The edge trim was missing from my box.",
+      "internalNote": "Packing slip lists the trim separately."
+    },
+    {
+      "id": "T-106",
+      "company": "juniper",
+      "subject": "Set aside spare tiles",
+      "status": "new",
+      "category": "Request",
+      "customer": {
+        "name": "Aino Salo",
+        "email": "aino.salo@example.com"
+      },
+      "opened": "2026-10-08T08:30:00Z",
+      "updated": "2026-10-08T11:45:00Z",
+      "message": "Could you set aside a spare pack from the same batch?"
+    },
+    {
+      "id": "T-107",
+      "company": "orbit",
+      "subject": "Slice the rye loaf",
+      "status": "open",
+      "category": "Request",
+      "customer": {
+        "name": "Farah Nuri",
+        "email": "farah.nuri@example.com"
+      },
+      "opened": "2026-11-09T08:30:00Z",
+      "updated": "2026-11-09T11:45:00Z",
+      "message": "Could you slice my rye loaf before pickup?",
+      "internalNote": "Pass the request to the morning baker."
+    },
+    {
+      "id": "T-108",
+      "company": "orbit",
+      "subject": "Check the sesame topping",
+      "status": "new",
+      "category": "Question",
+      "customer": {
+        "name": "Nils Viken",
+        "email": "nils.viken@example.com"
+      },
+      "opened": "2026-11-10T08:30:00Z",
+      "updated": "2026-11-10T11:45:00Z",
+      "message": "Does the round loaf come with a sesame topping?"
+    },
+    {
+      "id": "T-109",
+      "company": "juniper",
+      "subject": "Change my collection day",
+      "status": "waiting_on_customer",
+      "category": "Request",
+      "customer": {
+        "name": "Suri Anan",
+        "email": "suri.anan@example.com"
+      },
+      "opened": "2026-11-11T08:30:00Z",
+      "updated": "2026-11-11T11:45:00Z",
+      "message": "Can I collect my tiles later in the week?",
+      "internalNote": "Offer the next two collection days."
+    },
+    {
+      "id": "T-110",
+      "company": "orbit",
+      "subject": "Broken lid on pastry box",
+      "status": "new",
+      "category": "Problem",
+      "customer": {
+        "name": "Mira Halim",
+        "email": "mira.halim@example.com"
+      },
+      "opened": "2026-11-12T08:30:00Z",
+      "updated": "2026-11-12T11:45:00Z",
+      "message": "The lid on my pastry box came loose on the way home."
+    },
+    {
+      "id": "T-111",
+      "company": "orbit",
+      "subject": "Wrap the rolls separately",
+      "status": "open",
+      "category": "Request",
+      "customer": {
+        "name": "Eira Strand",
+        "email": "eira.strand@example.com"
+      },
+      "opened": "2026-11-13T08:30:00Z",
+      "updated": "2026-11-13T11:45:00Z",
+      "message": "Please wrap the rolls separately for our lunch.",
+      "internalNote": "Set out paper bags for the lunch order."
+    },
+    {
+      "id": "T-112",
+      "company": "orbit",
+      "subject": "Ask about smaller loaves",
+      "status": "new",
+      "category": "Question",
+      "customer": {
+        "name": "Sami Darin",
+        "email": "sami.darin@example.com"
+      },
+      "opened": "2026-11-14T08:30:00Z",
+      "updated": "2026-11-14T11:45:00Z",
+      "message": "Do you bake a smaller loaf with the same crust?"
+    }
+  ]
+}

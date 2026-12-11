@@ -1,0 +1,32 @@
+{
+  "name": "ticket-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "vitest run",
+    "typecheck": "node scripts/next.mjs typegen && tsc --noEmit && echo Typecheck passed.",
+    "smoke": "node --import tsx scripts/smoke.ts",
+    "get-update": "node --import tsx scripts/course/update.ts",
+    "check": "node --import tsx scripts/course/check.ts",
+    "hand-in": "node --import tsx scripts/course/hand-in.ts",
+    "tutor": "node --import tsx scripts/course/tutor.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

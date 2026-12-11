@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.work/
+course/tutor-mode
+*.tsbuildinfo
+next-env.d.ts
+course/learner.json.*
